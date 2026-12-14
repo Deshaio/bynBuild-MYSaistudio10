@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "MYS AI Studio",
+    "slug": "mys-ai-studio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.mystechnology.mysaistudio",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#080D16"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.mystechnology.mysaistudio",
+      "supportsTablet": true
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "يسمح MYS AI Studio باختيار الصور لإرسالها إلى نموذج الذكاء الاصطناعي.",
+          "cameraPermission": "يسمح MYS AI Studio باستخدام الكاميرا لالتقاط صورة وإرسالها."
+        }
+      ],
+      [
+        "expo-document-picker",
+        {
+          "iCloudContainerEnvironment": "Production"
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
